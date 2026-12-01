@@ -2741,6 +2741,12 @@
       "poster": "anime/anilist-196187.webp",
       "source": "anilist",
       "checkedAt": "2026-11-18T20:13:08.974Z"
+    },
+    "books-openlibrary-OL60835284M": {
+      "banner": null,
+      "poster": "books/openlibrary-OL60835284M.webp",
+      "source": "openlibrary",
+      "checkedAt": "2026-12-01T15:46:19.538Z"
     }
   }
 }
